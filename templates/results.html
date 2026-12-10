@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagnostic Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Diagnostic Results</h1>
+            <p>Submitted vehicle information</p>
+        </header>
+
+        <main class="form-card">
+
+            <h2>Vehicle Details</h2>
+
+            <p><strong>Make:</strong> {{ vehicle.make }}</p>
+            <p><strong>Model:</strong> {{ vehicle.model }}</p>
+            <p><strong>Year:</strong> {{ vehicle.year }}</p>
+            <p><strong>Engine:</strong> {{ vehicle.engine }}</p>
+            <p><strong>Fault Code:</strong> {{ vehicle.fault_code }}</p>
+            <p><strong>Symptoms:</strong> {{ vehicle.symptoms }}</p>
+            <p><strong>Configuration:</strong> {{ vehicle.configuration }}</p>
+
+            <div class="notice">
+                <h3>Demo Mode</h3>
+                <p>Your diagnostic information has been received successfully.</p>
+                <p>AI diagnostic analysis will be implemented in a later development stage.</p>
+            </div>
+
+            <a href="/" class="back-button">New Diagnostic Case</a>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
