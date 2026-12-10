@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automotive AI Diagnosis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Automotive AI Diagnosis</h1>
+            <p>Web Enhanced Automotive Fault Diagnosis System</p>
+        </header>
+
+        <main class="form-card">
+
+            <h2>Vehicle Information</h2>
+            <p>Enter your vehicle details and diagnostic information below.</p>
+
+            <form action="/diagnose" method="POST">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Vehicle Make</label>
+                        <input type="text" name="make" placeholder="e.g. BMW" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Vehicle Model</label>
+                        <input type="text" name="model" placeholder="e.g. 430d F32" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Year</label>
+                        <input type="number" name="year" placeholder="e.g. 2014" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Engine</label>
+                        <input type="text" name="engine" placeholder="e.g. N57D30" required>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label>Diagnostic Trouble Code</label>
+                    <input type="text" name="fault_code" placeholder="e.g. P0299" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Symptoms</label>
+                    <textarea name="symptoms" rows="4"
+                    placeholder="Describe the symptoms..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Diagnostic Configuration</label>
+
+                    <select name="configuration" required>
+                        <option value="A">Configuration A - AI Model Only</option>
+                        <option value="B">Configuration B - AI + Fault Code Database</option>
+                        <option value="C">Configuration C - AI + Database + RAG</option>
+                    </select>
+                </div>
+
+                <button type="submit">Submit Diagnostic Case</button>
+
+            </form>
+
+        </main>
+
+        <footer>
+            <p>Final Year Computer Science Project</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
